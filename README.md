@@ -1,6 +1,6 @@
 
 # 💫 About Me:
- Hi, I'm İkbal 🐈<br><br>🌷 Software Engineering Student<br><br>💻 Interested in<br>- 🎮 Game Development<br>- 📱 Mobile Development<br>- 🎨 UI/UX<br><br>🛠 Tech Stack<br>💛 C# • ⚙️ C++ • ☕ Java • 🐍 Python • 🗄️ SQL • 🎮 Unity<br><br>🌱 Always learning, always creating.<br>✨ Building one project at a time.
+ Hi, I'm İkbal 🐈<br><br>🌷 Software Engineering Student<br><br>💻 Interested in<br>- 🎮 Game Development<br>- 📱 Mobile Development<br><br><br>🛠 Tech Stack<br>💛 C# • ⚙️ C++ • ☕ Java • 🐍 Python • 🗄️ SQL • 🎮 Unity<br><br>🌱 Always learning, always creating.<br>✨ Building one project at a time.
 
 
 ## 🌐 Socials:

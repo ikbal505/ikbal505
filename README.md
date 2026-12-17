@@ -1,22 +1,55 @@
+<h1 align="center">Hi, I'm İkbal 🐈</h1>
+<h3 align="center">Software Engineering Student · Unity Game Developer</h3>
 
-# 💫 About Me:
- Hi, I'm İkbal 🐈<br><br>🌷 Software Engineering Student<br><br>💻 Interested in<br>- 🎮 Game Development<br>- 📱 Mobile Development<br><br><br>🛠 Tech Stack<br>💛 C# • ⚙️ C++ • ☕ Java • 🐍 Python • 🗄️ SQL • 🎮 Unity<br><br>🌱 Always learning, always creating.<br>✨ Building one project at a time.
-
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/ikbal-elmas-667657257) 
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Krita](https://img.shields.io/badge/Krita-203759?style=for-the-badge&logo=krita&logoColor=EEF37B) ![Clip Studio Paint](https://img.shields.io/badge/ClipStudioPaint-%23CFD3D3.svg?style=for-the-badge&logo=ClipStudioPaint&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ikbal505&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=ikbal505&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ikbal505&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
+<p align="center">
+  <a href="https://www.linkedin.com/in/ikbal-elmas-667657257"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <img src="https://img.shields.io/badge/Izmir,_Türkiye-555555?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
+  <img src="https://img.shields.io/badge/Open_to-Summer_2027_Internships-2ea44f?style=for-the-badge" alt="Open to internships"/>
+</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=ikbal505&icon=2&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🌷 About me
+
+- 🎓 3rd-year **Software Engineering** student at **Izmir University of Economics**
+- 🎮 Building **mobile games with Unity** as an intern at **Filossoft** (since Aug 2026)
+- 🤝 Former **Vice President** of the IUE Career Club (2025 – 2026)
+- 🔍 Curious about how things work under the hood, so I like building them from scratch
+- 🌍 Open to internships in **Türkiye** and **Spain**
+
+### 🚀 Featured projects
+
+| Project | What it is | Tech |
+|---|---|---|
+| [**http-server-from-scratch**](https://github.com/ikbal505/http-server-from-scratch) | Multithreaded HTTP/1.1 server with raw sockets: request parsing, routing, JSON endpoints, thread pool. No frameworks. | Java |
+| [**fsm-designer**](https://github.com/ikbal505/fsm-designer) | Finite state machine designer & simulator driven by a custom command parser, with save/load support. | Java |
+| [**city-route-finder**](https://github.com/ikbal505/city-route-finder) | Finds the fastest route between cities on a map loaded from a text file (backtracking search). | Java |
+| 🚧 **Barcelona Language Café** *(in progress)* | Cozy low-poly mobile game: run a café in Barcelona and learn Spanish by serving customers. | Unity · C# |
+
+### 🛠 Tech stack
+
+**Languages**<br>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+**Game dev & tools**<br>
+![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
+![itch.io](https://img.shields.io/badge/itch.io-FF0B34?style=flat-square&logo=itchdotio&logoColor=white)
+
+**Art**<br>
+![Krita](https://img.shields.io/badge/Krita-203759?style=flat-square&logo=krita&logoColor=EEF37B)
+![Clip Studio Paint](https://img.shields.io/badge/Clip_Studio_Paint-CFD3D3?style=flat-square&logo=clipstudiopaint&logoColor=black)
+
+### 📊 GitHub stats
+
+<p>
+  <img height="160" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ikbal505&layout=compact&theme=dark&hide_border=true" alt="Top languages"/>
+  <img height="160" src="https://streak-stats.demolab.com/?user=ikbal505&theme=dark&hide_border=true" alt="Streak"/>
+</p>
+
+<p align="center"><i>✨ Building one project at a time.</i></p>
